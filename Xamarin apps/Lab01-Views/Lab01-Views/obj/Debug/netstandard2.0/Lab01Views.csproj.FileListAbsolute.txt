@@ -1,0 +1,15 @@
+C:\Users\joshu\Xamarin apps\Lab01-Views\Lab01-Views\bin\Debug\netstandard2.0\Lab01Views.deps.json
+C:\Users\joshu\Xamarin apps\Lab01-Views\Lab01-Views\bin\Debug\netstandard2.0\Lab01Views.dll
+C:\Users\joshu\Xamarin apps\Lab01-Views\Lab01-Views\bin\Debug\netstandard2.0\ref\Lab01Views.dll
+C:\Users\joshu\Xamarin apps\Lab01-Views\Lab01-Views\bin\Debug\netstandard2.0\Lab01Views.pdb
+C:\Users\joshu\Xamarin apps\Lab01-Views\Lab01-Views\obj\Debug\netstandard2.0\Lab01Views.csproj.AssemblyReference.cache
+C:\Users\joshu\Xamarin apps\Lab01-Views\Lab01-Views\obj\Debug\netstandard2.0\Lab01Views.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joshu\Xamarin apps\Lab01-Views\Lab01-Views\obj\Debug\netstandard2.0\View\MainPage.xaml.g.cs
+C:\Users\joshu\Xamarin apps\Lab01-Views\Lab01-Views\obj\Debug\netstandard2.0\Lab01Views.AssemblyInfoInputs.cache
+C:\Users\joshu\Xamarin apps\Lab01-Views\Lab01-Views\obj\Debug\netstandard2.0\Lab01Views.AssemblyInfo.cs
+C:\Users\joshu\Xamarin apps\Lab01-Views\Lab01-Views\obj\Debug\netstandard2.0\Lab01Views.csproj.CoreCompileInputs.cache
+C:\Users\joshu\Xamarin apps\Lab01-Views\Lab01-Views\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Users\joshu\Xamarin apps\Lab01-Views\Lab01-Views\obj\Debug\netstandard2.0\Lab01Views.dll
+C:\Users\joshu\Xamarin apps\Lab01-Views\Lab01-Views\obj\Debug\netstandard2.0\refint\Lab01Views.dll
+C:\Users\joshu\Xamarin apps\Lab01-Views\Lab01-Views\obj\Debug\netstandard2.0\Lab01Views.pdb
+C:\Users\joshu\Xamarin apps\Lab01-Views\Lab01-Views\obj\Debug\netstandard2.0\ViewModel\App.xaml.g.cs

@@ -1,0 +1,15 @@
+C:\Users\joshu\Xamarin apps\AppPropina\AppPropina\bin\Debug\netstandard2.0\AppPropina.deps.json
+C:\Users\joshu\Xamarin apps\AppPropina\AppPropina\bin\Debug\netstandard2.0\AppPropina.dll
+C:\Users\joshu\Xamarin apps\AppPropina\AppPropina\bin\Debug\netstandard2.0\ref\AppPropina.dll
+C:\Users\joshu\Xamarin apps\AppPropina\AppPropina\bin\Debug\netstandard2.0\AppPropina.pdb
+C:\Users\joshu\Xamarin apps\AppPropina\AppPropina\obj\Debug\netstandard2.0\AppPropina.csproj.AssemblyReference.cache
+C:\Users\joshu\Xamarin apps\AppPropina\AppPropina\obj\Debug\netstandard2.0\AppPropina.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joshu\Xamarin apps\AppPropina\AppPropina\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Users\joshu\Xamarin apps\AppPropina\AppPropina\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+C:\Users\joshu\Xamarin apps\AppPropina\AppPropina\obj\Debug\netstandard2.0\AppPropina.AssemblyInfoInputs.cache
+C:\Users\joshu\Xamarin apps\AppPropina\AppPropina\obj\Debug\netstandard2.0\AppPropina.AssemblyInfo.cs
+C:\Users\joshu\Xamarin apps\AppPropina\AppPropina\obj\Debug\netstandard2.0\AppPropina.csproj.CoreCompileInputs.cache
+C:\Users\joshu\Xamarin apps\AppPropina\AppPropina\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Users\joshu\Xamarin apps\AppPropina\AppPropina\obj\Debug\netstandard2.0\AppPropina.dll
+C:\Users\joshu\Xamarin apps\AppPropina\AppPropina\obj\Debug\netstandard2.0\refint\AppPropina.dll
+C:\Users\joshu\Xamarin apps\AppPropina\AppPropina\obj\Debug\netstandard2.0\AppPropina.pdb

@@ -1,0 +1,15 @@
+C:\Users\joshu\Xamarin apps\calculadoraSalarial\calculadoraSalarial\obj\Debug\netstandard2.0\calculadoraSalarial.csproj.AssemblyReference.cache
+C:\Users\joshu\Xamarin apps\calculadoraSalarial\calculadoraSalarial\obj\Debug\netstandard2.0\calculadoraSalarial.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joshu\Xamarin apps\calculadoraSalarial\calculadoraSalarial\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Users\joshu\Xamarin apps\calculadoraSalarial\calculadoraSalarial\obj\Debug\netstandard2.0\calculadoraSalarial.AssemblyInfoInputs.cache
+C:\Users\joshu\Xamarin apps\calculadoraSalarial\calculadoraSalarial\obj\Debug\netstandard2.0\calculadoraSalarial.AssemblyInfo.cs
+C:\Users\joshu\Xamarin apps\calculadoraSalarial\calculadoraSalarial\obj\Debug\netstandard2.0\calculadoraSalarial.csproj.CoreCompileInputs.cache
+C:\Users\joshu\Xamarin apps\calculadoraSalarial\calculadoraSalarial\obj\Debug\netstandard2.0\View\calculadoraPage.xaml.g.cs
+C:\Users\joshu\Xamarin apps\calculadoraSalarial\calculadoraSalarial\bin\Debug\netstandard2.0\calculadoraSalarial.deps.json
+C:\Users\joshu\Xamarin apps\calculadoraSalarial\calculadoraSalarial\bin\Debug\netstandard2.0\calculadoraSalarial.dll
+C:\Users\joshu\Xamarin apps\calculadoraSalarial\calculadoraSalarial\bin\Debug\netstandard2.0\ref\calculadoraSalarial.dll
+C:\Users\joshu\Xamarin apps\calculadoraSalarial\calculadoraSalarial\bin\Debug\netstandard2.0\calculadoraSalarial.pdb
+C:\Users\joshu\Xamarin apps\calculadoraSalarial\calculadoraSalarial\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Users\joshu\Xamarin apps\calculadoraSalarial\calculadoraSalarial\obj\Debug\netstandard2.0\calculadoraSalarial.dll
+C:\Users\joshu\Xamarin apps\calculadoraSalarial\calculadoraSalarial\obj\Debug\netstandard2.0\refint\calculadoraSalarial.dll
+C:\Users\joshu\Xamarin apps\calculadoraSalarial\calculadoraSalarial\obj\Debug\netstandard2.0\calculadoraSalarial.pdb

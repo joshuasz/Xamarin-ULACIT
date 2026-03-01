@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppViews.semana3.MainPage">
+
+    <StackLayout>
+        <Frame BackgroundColor="#2196F3" Padding="24" CornerRadius="0">
+            <Label Text="App Views" HorizontalTextAlignment="Center" TextColor="White" FontSize="36"/>
+        </Frame>
+
+        <BoxView BackgroundColor="DarkBlue" HeightRequest="3"/>
+
+        <ProgressBar x:Name="progress"
+                     Progress="0.25"/>
+
+        <Button x:Name="btnSimular"
+                Text="Click"
+                Clicked="btnSimular_Clicked"/>
+
+        <BoxView BackgroundColor="DarkBlue" HeightRequest="3"/>
+
+        <SearchBar Placeholder="Buscar..."
+                   CancelButtonColor="Purple"
+                   SearchButtonPressed="SearchBar_SearchButtonPressed"
+                   TextChanged="SearchBar_TextChanged"/>
+
+        <BoxView BackgroundColor="DarkBlue" HeightRequest="3"/>
+
+        <Slider x:Name="slider"
+                Maximum="200"
+                Minimum="0"
+                Value="50"
+                BackgroundColor="Gray"
+                ValueChanged="slider_ValueChanged"/>
+
+        <Label x:Name="lblDisplaySlider" 
+               FontSize="Large"/>
+
+        <BoxView BackgroundColor="DarkBlue" HeightRequest="3"/>
+
+        <Stepper x:Name="stepper"
+                 Minimum="0"
+                 Maximum="200"
+                 Increment="10"
+                 ValueChanged="stepper_ValueChanged"/>
+
+        <Label x:Name="lblDisplayStepper"
+               FontSize="Large"/>
+
+        <BoxView BackgroundColor="DarkBlue" HeightRequest="3"/>
+
+        <Switch IsToggled="True"
+                Toggled="Switch_Toggled"/>
+
+        <BoxView BackgroundColor="DarkBlue" HeightRequest="3"/>
+
+        <TableView Intent="Form"
+                   BackgroundColor="LightGray"
+                   HasUnevenRows="True">
+                   
+            <TableRoot Title="Form Test">
+                <TableSection Title="Datos Generales"
+                                    TextColor="#000">
+                    <TextCell Text="Nombre"/>
+                    <EntryCell Placeholder="Nombre"/>
+                </TableSection>
+
+
+                <TableSection>
+                    <ViewCell>
+                        <ViewCell.View>
+                            <StackLayout>
+                                <BoxView BackgroundColor="Green"/>
+                                <StackLayout Orientation="Horizontal">
+                                    <Label Text="HOLA" FontSize="Large"/>
+                                    <Label Text="MUNDO!!!" FontSize="Body"/>
+                                </StackLayout>
+                                <BoxView BackgroundColor="Yellow"/>
+                            </StackLayout>
+                        </ViewCell.View>
+                    </ViewCell>
+                </TableSection>
+            </TableRoot>
+        </TableView>
+
+
+        
+
+
+    </StackLayout>
+
+</ContentPage>

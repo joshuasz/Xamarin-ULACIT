@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Application xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml" xmlns:local="clr-namespace:XamarinFirebaseApp.Converters"
+             x:Class="XamarinFirebaseApp.App">
+    <Application.Resources>
+        <ResourceDictionary>
+            <local:InvertedBooleanConverter x:Key="InvertedBooleanConverter" />
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

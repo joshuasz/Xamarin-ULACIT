@@ -1,0 +1,17 @@
+C:\Users\joshu\Xamarin apps\xamarin.layout\xamarin.layout\bin\Debug\netstandard2.0\xamarin.layout.deps.json
+C:\Users\joshu\Xamarin apps\xamarin.layout\xamarin.layout\bin\Debug\netstandard2.0\xamarin.layout.dll
+C:\Users\joshu\Xamarin apps\xamarin.layout\xamarin.layout\bin\Debug\netstandard2.0\ref\xamarin.layout.dll
+C:\Users\joshu\Xamarin apps\xamarin.layout\xamarin.layout\bin\Debug\netstandard2.0\xamarin.layout.pdb
+C:\Users\joshu\Xamarin apps\xamarin.layout\xamarin.layout\obj\Debug\netstandard2.0\xamarin.layout.csproj.AssemblyReference.cache
+C:\Users\joshu\Xamarin apps\xamarin.layout\xamarin.layout\obj\Debug\netstandard2.0\xamarin.layout.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joshu\Xamarin apps\xamarin.layout\xamarin.layout\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Users\joshu\Xamarin apps\xamarin.layout\xamarin.layout\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+C:\Users\joshu\Xamarin apps\xamarin.layout\xamarin.layout\obj\Debug\netstandard2.0\xamarin.layout.AssemblyInfoInputs.cache
+C:\Users\joshu\Xamarin apps\xamarin.layout\xamarin.layout\obj\Debug\netstandard2.0\xamarin.layout.AssemblyInfo.cs
+C:\Users\joshu\Xamarin apps\xamarin.layout\xamarin.layout\obj\Debug\netstandard2.0\xamarin.layout.csproj.CoreCompileInputs.cache
+C:\Users\joshu\Xamarin apps\xamarin.layout\xamarin.layout\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Users\joshu\Xamarin apps\xamarin.layout\xamarin.layout\obj\Debug\netstandard2.0\xamarin.layout.dll
+C:\Users\joshu\Xamarin apps\xamarin.layout\xamarin.layout\obj\Debug\netstandard2.0\refint\xamarin.layout.dll
+C:\Users\joshu\Xamarin apps\xamarin.layout\xamarin.layout\obj\Debug\netstandard2.0\xamarin.layout.pdb
+C:\Users\joshu\Xamarin apps\xamarin.layout\xamarin.layout\obj\Debug\netstandard2.0\AbsoluteLayout.xaml.g.cs
+C:\Users\joshu\Xamarin apps\xamarin.layout\xamarin.layout\obj\Debug\netstandard2.0\RelativeLayout.xaml.g.cs

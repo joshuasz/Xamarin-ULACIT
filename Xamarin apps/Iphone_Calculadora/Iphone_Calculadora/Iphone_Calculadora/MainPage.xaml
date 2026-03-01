@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Iphone_Calculadora.MainPage"
+             Background="black">
+
+    <StackLayout>
+        <Frame BackgroundColor="Black" Padding="24" CornerRadius="0">
+            <Label HorizontalTextAlignment="Center" TextColor="White" FontSize="36"/>
+        </Frame>
+
+        <Entry x:Name="Display" FontSize="70" Placeholder="0" HorizontalTextAlignment="End" TextColor="White" PlaceholderColor="White"/>
+
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <Button Text="AC" Clicked="OnClearButtonClicked" Grid.Row="1" Grid.Column="0" CornerRadius="1000" FontSize="30" BackgroundColor="#A5A5A5" FontAttributes="Bold"/>
+            <Button Text="+/-" Grid.Row="1" Grid.Column="1" CornerRadius="100" FontSize="40" BackgroundColor="#A5A5A5"/>
+            <Button Text="%" Clicked="OnPercentageButtonClicked" Grid.Row="1" Grid.Column="2" FontSize="60" CornerRadius="100" BackgroundColor="#A5A5A5"/>
+
+
+            <Button Text="7" Clicked="OnNumberButtonClicked" Grid.Row="2" Grid.Column="0" FontSize="60" CornerRadius="100" TextColor="White" BackgroundColor="#333333"/>
+            <Button Text="8" Clicked="OnNumberButtonClicked" Grid.Row="2" Grid.Column="1" FontSize="60" CornerRadius="100" TextColor="White" BackgroundColor="#333333"/>
+            <Button Text="9" Clicked="OnNumberButtonClicked" Grid.Row="2" Grid.Column="2" FontSize="60" CornerRadius="100" TextColor="White" BackgroundColor="#333333"/>
+            <Button Text="4" Clicked="OnNumberButtonClicked" Grid.Row="3" Grid.Column="0" FontSize="60" CornerRadius="100" TextColor="White" BackgroundColor="#333333"/>
+            <Button Text="5" Clicked="OnNumberButtonClicked" Grid.Row="3" Grid.Column="1" FontSize="60" CornerRadius="100" TextColor="White" BackgroundColor="#333333"/>
+            <Button Text="6" Clicked="OnNumberButtonClicked" Grid.Row="3" Grid.Column="2" FontSize="60" CornerRadius="100" TextColor="White" BackgroundColor="#333333"/>
+            <Button Text="1" Clicked="OnNumberButtonClicked" Grid.Row="4" Grid.Column="0" FontSize="60" CornerRadius="100" TextColor="White" BackgroundColor="#333333"/>
+            <Button Text="2" Clicked="OnNumberButtonClicked" Grid.Row="4" Grid.Column="1" FontSize="60" CornerRadius="100" TextColor="White" BackgroundColor="#333333"/>
+            <Button Text="3" Clicked="OnNumberButtonClicked" Grid.Row="4" Grid.Column="2" FontSize="60" CornerRadius="100" TextColor="White" BackgroundColor="#333333"/>
+            <Button Text="0" Clicked="OnNumberButtonClicked" Grid.Row="5" Grid.Column="0" Grid.ColumnSpan="2" FontSize="60" CornerRadius="100" TextColor="White" BackgroundColor="#333333"/>
+            <Button Text="," Clicked="OnCommaButtonClicked" Grid.Row="5" Grid.Column="2" FontSize="60" CornerRadius="100" TextColor="White" BackgroundColor="#333333"/>
+
+            <Button Text="÷" Clicked="OnOperationButtonClicked" Grid.Row="1" Grid.Column="3" BackgroundColor="#FF9F0A" CornerRadius="100" FontSize="60" TextColor="White"/>
+            <Button Text="X" Clicked="OnMultiplicationButtonClicked" Grid.Row="2" Grid.Column="3" FontSize="40" CornerRadius="100" BackgroundColor="#FF9F0A" TextColor="White"/>
+            <Button Text="-" Clicked="OnSubtractionButtonClicked" Grid.Row="3" Grid.Column="3" FontSize="60" CornerRadius="100" BackgroundColor="#FF9F0A" TextColor="White"/>
+            <Button Text="+" Clicked="OnAdditionButtonClicked" Grid.Row="4" Grid.Column="3" FontSize="60" CornerRadius="100" BackgroundColor="#FF9F0A" TextColor="White"/>
+            <Button Text="=" Clicked="OnEqualsButtonClicked" Grid.Row="5" Grid.Column="3" BackgroundColor="#FF9F0A" CornerRadius="100" FontSize="60" TextColor="White"/>
+
+
+
+
+
+        </Grid>
+    </StackLayout>
+</ContentPage>

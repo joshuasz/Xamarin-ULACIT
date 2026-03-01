@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="App.semana4.MainPage">
+    <ScrollView >
+        <StackLayout >
+            <!--#region Padding and Margin-->
+            <!--
+            <StackLayout BackgroundColor="Gray"
+                         Padding="50">  x, y, where x is left & right and Y is Top and bottom | left, top, right, bottom 
+                <Label Text="Padding" FontSize="Large" />
+                <BoxView BackgroundColor="Green"
+                         HeightRequest="400"/>
+            </StackLayout>
+
+            <StackLayout BackgroundColor="Crimson">
+                <Label Text="Margin" FontSize="Large" />
+                <BoxView BackgroundColor="Blue"
+                         HeightRequest="400"
+                         Margin="50"/>
+            </StackLayout> -->
+            <!--#endregion-->
+
+              <!-- Verticual option funciona con el AndExpand con los start, center, end and fill-->
+            <BoxView BackgroundColor="Crimson"
+                     HeightRequest="10"/>
+            <Label Text="Center"
+                   FontSize="Large" 
+                   VerticalOptions="CenterAndExpand"
+                   HorizontalOptions="CenterAndExpand"
+                   BackgroundColor="LightGray"/>
+
+            <BoxView BackgroundColor="Crimson"
+                     HeightRequest="10"/>
+            <Label Text="Start"
+                   FontSize="Large" 
+                   VerticalOptions="StartAndExpand"
+                   HorizontalOptions="StartAndExpand"
+                   BackgroundColor="LightGray"/>
+
+            <BoxView BackgroundColor="Crimson"
+                     HeightRequest="10"/>
+            <Label Text="End"
+                   FontSize="Large" 
+                   VerticalOptions="EndAndExpand"
+                   HorizontalOptions="EndAndExpand"
+                   BackgroundColor="LightGray"/>
+            
+            <BoxView BackgroundColor="Crimson"
+                     HeightRequest="10"/>
+            <Label Text="Fill"
+                   FontSize="Large" 
+                   VerticalOptions="FillAndExpand"
+                   HorizontalOptions="FillAndExpand"
+                   BackgroundColor="LightGray"/>
+        </StackLayout>
+    </ScrollView>
+
+</ContentPage>

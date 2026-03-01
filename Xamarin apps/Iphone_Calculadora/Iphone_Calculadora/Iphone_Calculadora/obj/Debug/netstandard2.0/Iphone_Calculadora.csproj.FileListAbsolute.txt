@@ -1,0 +1,15 @@
+C:\Users\danpo\Ruby\Iphone_Calculadora\Iphone_Calculadora\Iphone_Calculadora\obj\Debug\netstandard2.0\Iphone_Calculadora.csproj.AssemblyReference.cache
+C:\Users\danpo\Ruby\Iphone_Calculadora\Iphone_Calculadora\Iphone_Calculadora\obj\Debug\netstandard2.0\Iphone_Calculadora.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danpo\Ruby\Iphone_Calculadora\Iphone_Calculadora\Iphone_Calculadora\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Users\danpo\Ruby\Iphone_Calculadora\Iphone_Calculadora\Iphone_Calculadora\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+C:\Users\danpo\Ruby\Iphone_Calculadora\Iphone_Calculadora\Iphone_Calculadora\obj\Debug\netstandard2.0\Iphone_Calculadora.AssemblyInfoInputs.cache
+C:\Users\danpo\Ruby\Iphone_Calculadora\Iphone_Calculadora\Iphone_Calculadora\obj\Debug\netstandard2.0\Iphone_Calculadora.AssemblyInfo.cs
+C:\Users\danpo\Ruby\Iphone_Calculadora\Iphone_Calculadora\Iphone_Calculadora\obj\Debug\netstandard2.0\Iphone_Calculadora.csproj.CoreCompileInputs.cache
+C:\Users\danpo\Ruby\Iphone_Calculadora\Iphone_Calculadora\Iphone_Calculadora\obj\Debug\netstandard2.0\Iphone_Calculadora.dll
+C:\Users\danpo\Ruby\Iphone_Calculadora\Iphone_Calculadora\Iphone_Calculadora\obj\Debug\netstandard2.0\refint\Iphone_Calculadora.dll
+C:\Users\danpo\Ruby\Iphone_Calculadora\Iphone_Calculadora\Iphone_Calculadora\obj\Debug\netstandard2.0\Iphone_Calculadora.pdb
+C:\Users\danpo\Ruby\Iphone_Calculadora\Iphone_Calculadora\Iphone_Calculadora\bin\Debug\netstandard2.0\Iphone_Calculadora.deps.json
+C:\Users\danpo\Ruby\Iphone_Calculadora\Iphone_Calculadora\Iphone_Calculadora\bin\Debug\netstandard2.0\Iphone_Calculadora.dll
+C:\Users\danpo\Ruby\Iphone_Calculadora\Iphone_Calculadora\Iphone_Calculadora\bin\Debug\netstandard2.0\ref\Iphone_Calculadora.dll
+C:\Users\danpo\Ruby\Iphone_Calculadora\Iphone_Calculadora\Iphone_Calculadora\bin\Debug\netstandard2.0\Iphone_Calculadora.pdb
+C:\Users\danpo\Ruby\Iphone_Calculadora\Iphone_Calculadora\Iphone_Calculadora\obj\Debug\netstandard2.0\XamlC.stamp

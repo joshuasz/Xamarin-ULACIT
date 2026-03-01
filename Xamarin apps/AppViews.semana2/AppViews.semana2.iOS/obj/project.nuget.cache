@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "dgfUKb+eudmZpsMLEc9k44HmhFqBCYBRgdmjEvH7lU9QS9ItBKjhybPLj/e9YHiJuxuyikOjMi8ft3RUv3K4ng==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\joshu\\Xamarin apps\\AppViews.semana2\\AppViews.semana2.iOS\\AppViews.semana2.iOS.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\joshu\\.nuget\\packages\\system.numerics.vectors\\4.5.0\\system.numerics.vectors.4.5.0.nupkg.sha512",
+    "C:\\Users\\joshu\\.nuget\\packages\\xamarin.essentials\\1.7.0\\xamarin.essentials.1.7.0.nupkg.sha512",
+    "C:\\Users\\joshu\\.nuget\\packages\\xamarin.forms\\5.0.0.2196\\xamarin.forms.5.0.0.2196.nupkg.sha512"
+  ],
+  "logs": []
+}

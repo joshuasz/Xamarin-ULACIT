@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppColorSwitcher.MainPage">
+
+    <StackLayout>
+        <Frame BackgroundColor="#2196F3" Padding="24" CornerRadius="0">
+            <Label Text="Color Switcher" HorizontalTextAlignment="Center" TextColor="White" FontSize="36"/>
+        </Frame>
+
+        <StackLayout Padding="10,0">
+            <BoxView x:Name="boxColor"
+                     BackgroundColor="Black"
+                     HeightRequest="300"/>
+
+            <Label Text="Red" 
+                   FontSize="Large"
+                   TextColor="DarkRed"/>
+
+            <Slider x:Name="redSlider"
+                    BackgroundColor="LightGray"
+                    ThumbColor="DarkRed"
+                    ValueChanged="ChangeColor"/>
+
+            <Label Text="Green" 
+                    FontSize="Large"
+                    TextColor="DarkGreen"/>    
+
+            <Slider x:Name="greenSlider"
+                    BackgroundColor="LightGray"
+                    ThumbColor="DarkGreen"
+                    ValueChanged="ChangeColor"/>
+
+            <Label Text="Blue" 
+                   FontSize="Large"
+                   TextColor="DarkBlue"/>
+
+            <Slider x:Name="blueSlider"
+                    BackgroundColor="LightGray"
+                    ThumbColor="DarkBlue"
+                    ValueChanged="ChangeColor"/>
+
+            <Label x:Name="lblRGB"
+                   Text="Valor RGB:"
+                   FontSize="Large"/>
+
+            <Label x:Name="lblHexa"
+                   Text="Valor Hexadecimal:"
+                   FontSize="Large"/>
+            
+            
+            
+            
+        </StackLayout>
+        
+    </StackLayout>
+
+</ContentPage>

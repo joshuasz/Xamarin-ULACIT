@@ -1,0 +1,596 @@
+﻿<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Lab01_Views.MainPage">
+
+
+    <!-- LAB 01 - JOSHUA EDUARDO SILVA ZAPATA-->
+
+    <ScrollView>
+
+        <!-- Titulo -->
+    <StackLayout>
+        <Frame BackgroundColor="#5396CA" Padding="12" CornerRadius="2" Margin="0,0,0,0">
+                <Label Text="Calculadora Salarial" 
+                       HorizontalTextAlignment="Center" 
+                       TextColor="White" 
+                       FontSize="20" 
+                       FontAttributes="Bold"/>
+        </Frame>
+        <!-- Titulo 2-->
+        <StackLayout Background="#ACACAC"
+                     Padding="10"
+                     Margin="0,-5,0,0">
+            <Label Text="Ingrese sus Datos en Colones"
+                   TextColor="White"
+                   FontSize="16"/>
+        </StackLayout>
+        <!-- 1.Salario bruto y comisiones -->
+<Grid Margin="5,5,10,3" ColumnSpacing="10" RowSpacing="0">
+    <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="Auto" />
+        <ColumnDefinition Width="Auto" />
+        <ColumnDefinition Width="*" />
+    </Grid.ColumnDefinitions>
+
+    <!--número -->
+    <Frame BackgroundColor="#5396CA" 
+           Padding="5" 
+           HeightRequest="20"
+           WidthRequest="20" 
+           CornerRadius="50" 
+           HorizontalOptions="Center" 
+           VerticalOptions="Center">
+        <Label Text="1" 
+               TextColor="White" 
+               FontSize="15" 
+               HorizontalOptions="Center" 
+               VerticalOptions="Center"/>
+    </Frame>
+
+    <!--subtitulo -->
+    <Label Text="Salario bruto y comisiones"
+           FontSize="13"
+           WidthRequest="170" 
+           TextColor="Black"
+           VerticalOptions="Center"
+           HorizontalOptions="Start"
+           Grid.Column="1">
+    </Label>
+
+    <!-- Entrada de datos -->
+    <Frame BorderColor="Black"
+           
+           Padding="0"
+           HorizontalOptions="FillAndExpand"
+           Grid.Column="2">
+        <Entry Placeholder="¢"
+               x:Name="txtSalarioBrutoComision"
+               Text="{Binding calcSalarialModel.SalarioBrutoComision}"
+               FontSize="10"
+               HeightRequest="35"
+               HorizontalTextAlignment="Start"
+               VerticalTextAlignment="Center">
+        </Entry>
+    </Frame>
+</Grid>
+        <BoxView BackgroundColor="Gray" HeightRequest="0.2"/>
+
+<!-- 2.Otros ingresos salariales ocasionales -->
+            <Grid Margin="5,5,10,3" ColumnSpacing="10" RowSpacing="0">
+    <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="Auto" />
+        <ColumnDefinition Width="Auto" />
+        <ColumnDefinition Width="*" />
+    </Grid.ColumnDefinitions>
+
+    <!--número -->
+    <Frame BackgroundColor="#5396CA" 
+           Padding="5" 
+           HeightRequest="20"
+           WidthRequest="20" 
+           CornerRadius="50" 
+           HorizontalOptions="Center" 
+           VerticalOptions="Center">
+        <Label Text="2" 
+               TextColor="White" 
+               FontSize="15" 
+               HorizontalOptions="Center" 
+               VerticalOptions="Center"/>
+    </Frame>
+
+    <!--subtitulo -->
+    <Label Text="Otros ingresos salariales ocasionales"
+           FontSize="13"
+           WidthRequest="170" 
+           TextColor="Black"
+           VerticalOptions="Center"
+           HorizontalOptions="Start"
+           Grid.Column="1">
+    </Label>
+
+    <!-- Entrada de datos -->
+    <Frame BorderColor="Black"
+           
+           Padding="0"
+           HorizontalOptions="FillAndExpand"
+           Grid.Column="2">
+        <Entry Placeholder="¢"
+               x:Name="txtIngresoSalarialOcasional"
+               Text="{Binding calcSalarialModel.IngresoSalarialOcasional}"
+               FontSize="10"
+               HeightRequest="35"
+               HorizontalTextAlignment="Start"
+               VerticalTextAlignment="Center">
+        </Entry>
+    </Frame>
+</Grid>
+        <BoxView BackgroundColor="Gray" HeightRequest="0.2"/>
+
+        <!-- 3.Reembolso de gastos no salariales ni gravables -->
+            <Grid Margin="5,5,10,3" ColumnSpacing="10" RowSpacing="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <!--número -->
+            <Frame BackgroundColor="#5396CA" 
+           Padding="5" 
+           HeightRequest="20"
+           WidthRequest="20" 
+           CornerRadius="50" 
+           HorizontalOptions="Center" 
+           VerticalOptions="Center">
+                <Label Text="3" 
+               TextColor="White" 
+               FontSize="15" 
+               HorizontalOptions="Center" 
+               VerticalOptions="Center"/>
+            </Frame>
+
+            <!--subtitulo -->
+            <Label Text="Reembolso de gastos no salariales ni gravables"
+                   FontSize="13"
+                   WidthRequest="170" 
+                   TextColor="Black"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Start"
+                   Grid.Column="1">
+            </Label>
+
+            <!-- Entrada de datos -->
+            <Frame BorderColor="Black"
+                   Padding="0"
+                   HorizontalOptions="FillAndExpand"
+                   Grid.Column="2">
+                <Entry Placeholder="¢"
+                       x:Name="ReembolsoGastosNoSalarialGravable"
+                       Text="{Binding calcSalarialModel.ReembolsoGastosNoSalarialGravable}"
+                       FontSize="10"
+                       HeightRequest="35"
+                       HorizontalTextAlignment="Start"
+                       VerticalTextAlignment="Center">
+                </Entry>
+            </Frame>
+        </Grid>
+        <BoxView BackgroundColor="Gray" HeightRequest="0.2"/>
+
+
+        <!-- TOTAL INGRESOS -->
+        <Grid Margin="3" ColumnSpacing="10" RowSpacing="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            
+
+            <!-- subtitulo -->
+            <Label Text="Total Ingresos Laborales"
+                   FontSize="15"
+                   FontAttributes="Bold"
+                   WidthRequest="200" 
+                   TextColor="Black"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Start"
+                   Grid.Column="1">
+            </Label>
+
+            <Label x:Name="lblTotalIngresos"
+                   FontAttributes="Bold"
+                   Text="{Binding calcSalarialModel.TotalIngresos}"
+                   TextColor="Black"
+                   FontSize="15"
+                   Grid.Column="2"
+                   VerticalTextAlignment="Center"
+                   HorizontalTextAlignment="Start"/>
+
+            
+        </Grid>
+            <BoxView BackgroundColor="Gray" HeightRequest="0.2"/>
+
+            <Grid Margin="7" ColumnSpacing="10" RowSpacing="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <!-- BONTON CALCULAR -->
+            <Button x:Name="btnCalcular"
+                    Command="{Binding OperationsCommand}"
+                    Text="Calcular"
+                    Grid.Column="2"
+                    FontSize="9"
+                    FontAttributes="Bold"
+                    Margin="0"
+                    TextColor="White"
+                    BorderColor="OrangeRed"
+                    BackgroundColor="#E3572A"
+                    HorizontalOptions="End"
+                    VerticalOptions="End"
+                    HeightRequest="30"
+                    WidthRequest="70"
+            />
+        </Grid>
+
+        <!-- Titulo 2-->
+        <StackLayout Background="#ACACAC"
+             Padding="10"
+             Margin="0,-5,0,0">
+            <Label Text="Deducciones"
+           TextColor="White"
+           FontSize="16"/>
+        </StackLayout>
+
+        <!-- CCSS -->
+        <Grid Margin="2" ColumnSpacing="10" RowSpacing="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+
+
+            <!-- CCSS -->
+            <Label Text="CCSS"
+           FontSize="14"
+           WidthRequest="200" 
+           TextColor="Black"
+           VerticalOptions="Center"
+           HorizontalOptions="Start"
+           Grid.Column="1">
+            </Label>
+
+            
+
+
+        </Grid>
+            <BoxView BackgroundColor="Gray" HeightRequest="0.2"/>
+
+            <!-- Enfermedad y maternidad -->
+        <Grid Margin="2" ColumnSpacing="10" RowSpacing="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+
+
+            <!-- LBL Enfermedad y maternidad -->
+            <Label Text="Enfermedad y Maternidad 5.5%"
+                    FontSize="14"
+                    WidthRequest="200" 
+                    TextColor="Black"
+                    VerticalOptions="Center"
+                    HorizontalOptions="Start"
+                    Grid.Column="1">
+            </Label>
+
+            <Label x:Name="lblEnfermedadYMaternidad"
+                    FontAttributes="Bold"
+                    Text="{Binding calcSalarialModel.EnfermedadYMaternidad}"
+                    TextColor="Black"
+                    FontSize="15"
+                    Grid.Column="2"
+                    VerticalTextAlignment="Center"
+                    HorizontalTextAlignment="Start"/>
+
+
+        </Grid>
+        <BoxView BackgroundColor="Gray" HeightRequest="0.2"/>
+
+        <!-- Invalidez y Muerte -->
+        <Grid Margin="2" ColumnSpacing="10" RowSpacing="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <!-- LBL Invalidez y Muerte -->
+            <Label Text="Invalidez y Muerte 3.84%"
+                    FontSize="14"
+                    WidthRequest="200" 
+                    TextColor="Black"
+                    VerticalOptions="Center"
+                    HorizontalOptions="Start"
+                    Grid.Column="1">
+            </Label>
+
+            <Label x:Name="lblInvalidezYMuerte"
+                    FontAttributes="Bold"
+                    Text="{Binding calcSalarialModel.InvalidezYMuerte}"
+                    TextColor="Black"
+                    FontSize="15"
+                    Grid.Column="2"
+                    VerticalTextAlignment="Center"
+                    HorizontalTextAlignment="Start"/>
+
+
+        </Grid>
+        <BoxView BackgroundColor="Gray" HeightRequest="0.2"/>
+        
+         <!-- Aporte Trabajador Banco Popular  -->
+            <Grid Margin="2" ColumnSpacing="10" RowSpacing="0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <!-- LBL Aporte Trabajador Banco Popular -->
+                <Label Text="Aporte Trabajador Banco Popular 1%"
+                    FontSize="14"
+                    WidthRequest="200" 
+                    TextColor="Black"
+                    VerticalOptions="Center"
+                    HorizontalOptions="Start"
+                    Grid.Column="1">
+                </Label>
+
+                <Label x:Name="lblAporteBancoPopular"
+                    FontAttributes="Bold"
+                    Text="{Binding calcSalarialModel.AporteTrabajadorBancoPopular}"
+                    TextColor="Black"
+                    FontSize="15"
+                    Grid.Column="2"
+                    VerticalTextAlignment="Center"
+                    HorizontalTextAlignment="Start"/>
+
+
+
+
+            </Grid>
+
+            <BoxView BackgroundColor="Gray" HeightRequest="0.2"/>
+        
+         <!-- Asociacion Solidarista -->
+        <Grid Margin="2" ColumnSpacing="10" RowSpacing="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <!-- LBL Asociacion Solidarista -->
+            <Label Text="Asociación Solidarista"
+                    FontSize="14"
+                    WidthRequest="200" 
+                    TextColor="Black"
+                    VerticalOptions="Center"
+                    HorizontalOptions="Start"
+                    Grid.Column="1">
+            </Label>
+
+            <Label x:Name="lblAporteAsociacionSolidarista"
+                    FontAttributes="Bold"
+                    Text="{Binding calcSalarialModel.AporteAsociacionSolidarista}"
+                    TextColor="Black"
+                    FontSize="15"
+                    Grid.Column="2"
+                    VerticalTextAlignment="Center"
+                    HorizontalTextAlignment="Start"/>
+
+
+        </Grid>
+
+        <!-- entry -->
+        <Grid Margin="0" ColumnSpacing="10" RowSpacing="0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <!-- Entrada de datos -->
+            <Frame BorderColor="Black"
+                   Margin="0"
+                   Padding="0"
+                   HorizontalOptions="StartAndExpand"
+                   VerticalOptions="StartAndExpand"
+                   HeightRequest="32"
+                   WidthRequest="100"
+                   Grid.Column="2">
+                    <Entry x:Name="txtPorcentajeAporteAsociacionSolidarista"
+                           Text="{Binding CalcSalarialModel.AporteAsociacionSolidarista}"
+                           Placeholder="%"
+                           FontSize="10"
+                           HeightRequest="35"
+                           HorizontalOptions="FillAndExpand"
+                           VerticalOptions="StartAndExpand"
+                           HorizontalTextAlignment="Start"
+                           VerticalTextAlignment="Center">
+                </Entry>
+            </Frame>
+        </Grid>
+        <BoxView BackgroundColor="Gray" HeightRequest="0.2"/>
+
+            <!-- Plan de pensiones complementarias -->
+            <Grid Margin="5,5,10,3" ColumnSpacing="10" RowSpacing="0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+
+                <!--subtitulo -->
+                <Label Text="Plan de Pensiones Complementarias"
+                       FontSize="14"
+                       WidthRequest="170" 
+                       TextColor="Black"
+                       VerticalOptions="Center"
+                       HorizontalOptions="Start"
+                       Grid.Column="1">
+                </Label>
+
+                <!-- Entrada de datos -->
+                
+                <Frame BorderColor="Black"
+                       Padding="0"
+                       HorizontalOptions="FillAndExpand"
+                       Grid.Column="2">
+                    <Entry x:Name="txtPlanDePensionesComplementarias"
+                           Text="{Binding calcSalarialModel.PlanPensionesComplementarias}"
+                           Placeholder="¢"
+                           FontSize="10"
+                           HeightRequest="35"
+                           HorizontalTextAlignment="Start"
+                           VerticalTextAlignment="Center">
+                    </Entry>
+                </Frame>
+            </Grid>
+            <BoxView BackgroundColor="Gray" HeightRequest="0.2"/>
+
+
+            <!-- Salario Gravable -->
+            <Grid Margin="3" ColumnSpacing="10" RowSpacing="0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+
+
+                <!-- Salario Gravable -->
+                <Label Text="Salario Gravable"
+                       FontSize="14"
+                       WidthRequest="200" 
+                       TextColor="Black"
+                       VerticalOptions="Center"
+                       HorizontalOptions="Start"
+                       Grid.Column="1">
+                </Label>
+
+                <Label x:Name="lblSalarioGravable"
+                       FontAttributes="Bold"
+                       Text="{Binding calcSalarialModel.SalarioGravable}"
+                       TextColor="Black"
+                       FontSize="15"
+                       Grid.Column="2"
+                       VerticalTextAlignment="Center"
+                       HorizontalTextAlignment="Start"/>
+            </Grid>
+            <BoxView BackgroundColor="Gray" HeightRequest="0.2"/>
+
+            <!-- Impuesto sobre la Renta empleados  -->
+            <Grid Margin="2" ColumnSpacing="10" RowSpacing="0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <!-- LBL Impuesto sobre la Renta empleados -->
+                <Label Text="Impuesto sobre la Renta empleados"
+                        FontSize="14"
+                        WidthRequest="200" 
+                        TextColor="Black"
+                        VerticalOptions="Center"
+                        HorizontalOptions="Start"
+                        Grid.Column="1">
+                </Label>
+
+                <Label x:Name="lblImpuestoRentaEmpleados"
+                        FontAttributes="Bold"
+                        Text="{Binding calcSalarialModel.ImpuestoRentaEmpleados}"
+                        TextColor="Black"
+                        FontSize="15"
+                        Grid.Column="2"
+                        VerticalTextAlignment="Center"
+                        HorizontalTextAlignment="Start"/>
+
+            </Grid>
+            <BoxView BackgroundColor="Gray" HeightRequest="0.2"/>
+
+            <!-- Total Deducciones  -->
+            <Grid Margin="2" ColumnSpacing="10" RowSpacing="0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <!-- LBL Total Deducciones -->
+                <Label Text="Total Deducciones"
+                        FontSize="14"
+                        WidthRequest="200" 
+                        TextColor="Black"
+                        VerticalOptions="Center"
+                        HorizontalOptions="Start"
+                        Grid.Column="1">
+                </Label>
+
+                <Label x:Name="lblTotalDeducciones"
+                        FontAttributes="Bold"
+                        Text="{Binding calcSalarialModel.TotalDeducciones}"
+                        TextColor="Black"
+                        FontSize="15"
+                        Grid.Column="2"
+                        VerticalTextAlignment="Center"
+                        HorizontalTextAlignment="Start"/>
+
+            </Grid>
+            <BoxView BackgroundColor="Gray" HeightRequest="0.2"/>
+
+            <!-- Ingresos Netos  -->
+            <Grid Margin="2" ColumnSpacing="10" RowSpacing="0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <!-- LBL Ingresos Netos -->
+                <Label Text="Ingresos Netos"
+                        FontSize="14"
+                        WidthRequest="200" 
+                        TextColor="Black"
+                        VerticalOptions="Center"
+                        HorizontalOptions="Start"
+                        Grid.Column="1">
+                </Label>
+
+                <Label x:Name="lblTotalIngresosNetos"
+                        FontAttributes="Bold"
+                        Text="{Binding calcSalarialModel.TotalIngresosNetos}"
+                        TextColor="Black"
+                        FontSize="15"
+                        Grid.Column="2"
+                        VerticalTextAlignment="Center"
+                        HorizontalTextAlignment="Start"/>
+
+            </Grid>
+            <BoxView BackgroundColor="Gray" HeightRequest="0.2"/>
+
+
+        </StackLayout>
+    </ScrollView>
+
+</ContentPage>

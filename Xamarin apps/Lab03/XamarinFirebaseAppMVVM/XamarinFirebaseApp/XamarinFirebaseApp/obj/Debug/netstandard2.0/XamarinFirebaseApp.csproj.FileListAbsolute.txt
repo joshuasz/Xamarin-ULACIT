@@ -1,0 +1,76 @@
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseApp\XamarinFirebaseApp\XamarinFirebaseApp\bin\Debug\netstandard2.0\XamarinFirebaseApp.deps.json
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseApp\XamarinFirebaseApp\XamarinFirebaseApp\bin\Debug\netstandard2.0\XamarinFirebaseApp.dll
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseApp\XamarinFirebaseApp\XamarinFirebaseApp\bin\Debug\netstandard2.0\ref\XamarinFirebaseApp.dll
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseApp\XamarinFirebaseApp\XamarinFirebaseApp\bin\Debug\netstandard2.0\XamarinFirebaseApp.pdb
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseApp\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.csproj.AssemblyReference.cache
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseApp\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseApp\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\App.xaml.g.cs
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseApp\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseApp\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.AssemblyInfoInputs.cache
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseApp\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.AssemblyInfo.cs
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseApp\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.csproj.CoreCompileInputs.cache
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseApp\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamlC.stamp
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseApp\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.dll
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseApp\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\refint\XamarinFirebaseApp.dll
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseApp\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.pdb
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseApp\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\View\StudentListPage.xaml.g.cs
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseApp\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\View\StudentEntry.xaml.g.cs
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseApp\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\View\StudentDetails.xaml.g.cs
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseApp\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\View\StudentEdit.xaml.g.cs
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\bin\Debug\netstandard2.0\XamarinFirebaseApp.deps.json
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\bin\Debug\netstandard2.0\XamarinFirebaseApp.dll
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\bin\Debug\netstandard2.0\ref\XamarinFirebaseApp.dll
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\bin\Debug\netstandard2.0\XamarinFirebaseApp.pdb
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.csproj.AssemblyReference.cache
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\App.xaml.g.cs
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\View\StudentDetails.xaml.g.cs
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\View\StudentEdit.xaml.g.cs
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\View\StudentEntry.xaml.g.cs
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\View\StudentListPage.xaml.g.cs
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.AssemblyInfoInputs.cache
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.AssemblyInfo.cs
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.csproj.CoreCompileInputs.cache
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamlC.stamp
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.dll
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\refint\XamarinFirebaseApp.dll
+D:\160365G1 LENGUAJE RUBY ON RAILS\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.pdb
+C:\Users\joshu\Downloads\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.csproj.AssemblyReference.cache
+C:\Users\joshu\Downloads\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joshu\Downloads\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Users\joshu\Downloads\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+C:\Users\joshu\Downloads\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\View\StudentDetails.xaml.g.cs
+C:\Users\joshu\Downloads\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\View\StudentEdit.xaml.g.cs
+C:\Users\joshu\Downloads\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\View\StudentEntry.xaml.g.cs
+C:\Users\joshu\Downloads\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\View\StudentListPage.xaml.g.cs
+C:\Users\joshu\Downloads\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.AssemblyInfoInputs.cache
+C:\Users\joshu\Downloads\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.AssemblyInfo.cs
+C:\Users\joshu\Downloads\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.csproj.CoreCompileInputs.cache
+C:\Users\joshu\Downloads\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.dll
+C:\Users\joshu\Downloads\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\refint\XamarinFirebaseApp.dll
+C:\Users\joshu\Downloads\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.pdb
+C:\Users\joshu\Downloads\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\bin\Debug\netstandard2.0\XamarinFirebaseApp.deps.json
+C:\Users\joshu\Downloads\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\bin\Debug\netstandard2.0\XamarinFirebaseApp.dll
+C:\Users\joshu\Downloads\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\bin\Debug\netstandard2.0\ref\XamarinFirebaseApp.dll
+C:\Users\joshu\Downloads\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\bin\Debug\netstandard2.0\XamarinFirebaseApp.pdb
+C:\Users\joshu\Downloads\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Users\joshu\Xamarin apps\Lab03\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\bin\Debug\netstandard2.0\XamarinFirebaseApp.deps.json
+C:\Users\joshu\Xamarin apps\Lab03\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\bin\Debug\netstandard2.0\XamarinFirebaseApp.dll
+C:\Users\joshu\Xamarin apps\Lab03\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\bin\Debug\netstandard2.0\ref\XamarinFirebaseApp.dll
+C:\Users\joshu\Xamarin apps\Lab03\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\bin\Debug\netstandard2.0\XamarinFirebaseApp.pdb
+C:\Users\joshu\Xamarin apps\Lab03\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.csproj.AssemblyReference.cache
+C:\Users\joshu\Xamarin apps\Lab03\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joshu\Xamarin apps\Lab03\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Users\joshu\Xamarin apps\Lab03\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+C:\Users\joshu\Xamarin apps\Lab03\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.AssemblyInfoInputs.cache
+C:\Users\joshu\Xamarin apps\Lab03\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.AssemblyInfo.cs
+C:\Users\joshu\Xamarin apps\Lab03\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.csproj.CoreCompileInputs.cache
+C:\Users\joshu\Xamarin apps\Lab03\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Users\joshu\Xamarin apps\Lab03\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.dll
+C:\Users\joshu\Xamarin apps\Lab03\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\refint\XamarinFirebaseApp.dll
+C:\Users\joshu\Xamarin apps\Lab03\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\XamarinFirebaseApp.pdb
+C:\Users\joshu\Xamarin apps\Lab03\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\View\TareaDetails.xaml.g.cs
+C:\Users\joshu\Xamarin apps\Lab03\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\View\TareaEdit.xaml.g.cs
+C:\Users\joshu\Xamarin apps\Lab03\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\View\TareaEntry.xaml.g.cs
+C:\Users\joshu\Xamarin apps\Lab03\XamarinFirebaseAppMVVM\XamarinFirebaseApp\XamarinFirebaseApp\obj\Debug\netstandard2.0\View\TareaListPage.xaml.g.cs

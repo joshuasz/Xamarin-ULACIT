@@ -1,0 +1,15 @@
+C:\Users\joshu\Xamarin apps\AppColorSwitcher\AppColorSwitcher\bin\Debug\netstandard2.0\AppColorSwitcher.deps.json
+C:\Users\joshu\Xamarin apps\AppColorSwitcher\AppColorSwitcher\bin\Debug\netstandard2.0\AppColorSwitcher.dll
+C:\Users\joshu\Xamarin apps\AppColorSwitcher\AppColorSwitcher\bin\Debug\netstandard2.0\ref\AppColorSwitcher.dll
+C:\Users\joshu\Xamarin apps\AppColorSwitcher\AppColorSwitcher\bin\Debug\netstandard2.0\AppColorSwitcher.pdb
+C:\Users\joshu\Xamarin apps\AppColorSwitcher\AppColorSwitcher\obj\Debug\netstandard2.0\AppColorSwitcher.csproj.AssemblyReference.cache
+C:\Users\joshu\Xamarin apps\AppColorSwitcher\AppColorSwitcher\obj\Debug\netstandard2.0\AppColorSwitcher.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joshu\Xamarin apps\AppColorSwitcher\AppColorSwitcher\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Users\joshu\Xamarin apps\AppColorSwitcher\AppColorSwitcher\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+C:\Users\joshu\Xamarin apps\AppColorSwitcher\AppColorSwitcher\obj\Debug\netstandard2.0\AppColorSwitcher.AssemblyInfoInputs.cache
+C:\Users\joshu\Xamarin apps\AppColorSwitcher\AppColorSwitcher\obj\Debug\netstandard2.0\AppColorSwitcher.AssemblyInfo.cs
+C:\Users\joshu\Xamarin apps\AppColorSwitcher\AppColorSwitcher\obj\Debug\netstandard2.0\AppColorSwitcher.csproj.CoreCompileInputs.cache
+C:\Users\joshu\Xamarin apps\AppColorSwitcher\AppColorSwitcher\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Users\joshu\Xamarin apps\AppColorSwitcher\AppColorSwitcher\obj\Debug\netstandard2.0\AppColorSwitcher.dll
+C:\Users\joshu\Xamarin apps\AppColorSwitcher\AppColorSwitcher\obj\Debug\netstandard2.0\refint\AppColorSwitcher.dll
+C:\Users\joshu\Xamarin apps\AppColorSwitcher\AppColorSwitcher\obj\Debug\netstandard2.0\AppColorSwitcher.pdb

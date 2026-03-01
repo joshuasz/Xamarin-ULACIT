@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="xamarin.layout.MainPage">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="100"/> <!-- 0 -->
+            <RowDefinition Height="*"/> <!-- 1 -->
+            <RowDefinition Height="*"/> <!-- 2 -->
+
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/> <!-- 0 -->
+            <ColumnDefinition Width="3*"/> <!-- 1 -->
+            <ColumnDefinition Width="*"/> <!-- 2 -->
+        </Grid.ColumnDefinitions>
+        
+        <Button Text="HOLA"
+                BackgroundColor="MediumPurple"
+                Grid.ColumnSpan="3"/>
+        
+        <Button Text="SALUDOS"
+                BackgroundColor="OrangeRed"
+                Grid.Row="1"
+                Grid.Column="1"
+                />
+        
+        <Button Text="ADIOS"
+                BackgroundColor="YellowGreen"
+                Grid.Row="2"
+                Grid.Column="2"/>
+    </Grid>
+    
+
+</ContentPage>

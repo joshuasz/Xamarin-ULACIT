@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="xamarin.layout.RelativeLayout">
+    <RelativeLayout>
+        <!-- (valor * factor) + constante RELATIVO AL PADRE/CONTENEDOR -->
+        <BoxView x:Name="box1"
+             BackgroundColor="Yellow"
+             WidthRequest="200"
+             HeightRequest="100"
+             RelativeLayout.WidthConstraint="{
+                ConstraintExpression
+                    Type=RelativeToParent,
+                    Property= Width, 
+                    Factor=1,
+                    Constant=0
+                }"/>
+
+        <BoxView x:Name="box2"
+             BackgroundColor="Black"
+             WidthRequest="200"
+             HeightRequest="40"
+             RelativeLayout.WidthConstraint="{
+                ConstraintExpression
+                    Type=RelativeToParent,
+                    Property= Width, 
+                    Factor=1,
+                    Constant=0
+                }"
+             RelativeLayout.XConstraint="{
+                ConstraintExpression
+                    Type=RelativeToView,
+                    ElementName=box1,
+                    Property=Y,
+                    Factor=1,
+                    Constant=0
+                }"
+             RelativeLayout.YConstraint="{
+                ConstraintExpression
+                    Type=RelativeToView,
+                    ElementName=box1,
+                    Property=Y,
+                    Factor=0,
+                    Constant=100
+                }"
+             />
+        <Button BackgroundColor="Black"
+            WidthRequest="100"
+            HeightRequest="100"
+            RelativeLayout.XConstraint="{
+                ConstraintExpression
+                Type=RelativeToParent,
+                Property=X,
+                Factor=1,   
+                Constant=150
+                }"
+           RelativeLayout.YConstraint="{
+                ConstraintExpression
+                Type=RelativeToParent,
+                Property=Y,
+                Factor=0,   
+                Constant=60
+                }" CornerRadius="75"
+                />
+        <Button BackgroundColor="White"
+            WidthRequest="80"
+            HeightRequest="80"
+            RelativeLayout.XConstraint="{
+                ConstraintExpression
+                Type=RelativeToParent,
+                Property=X,
+                Factor=0,   
+                Constant=160
+                }"
+           RelativeLayout.YConstraint="{
+                ConstraintExpression
+                Type=RelativeToParent,
+                Property=Y,
+                Factor=0,   
+                Constant=70
+                }" CornerRadius="75"
+            
+                />
+        <Button BackgroundColor="White"
+            WidthRequest="60"
+            HeightRequest="60"
+            RelativeLayout.XConstraint="{
+                ConstraintExpression
+                Type=RelativeToParent,
+                Property=X,
+                Factor=0,   
+                Constant=170
+                }"
+           RelativeLayout.YConstraint="{
+                ConstraintExpression
+                Type=RelativeToParent,
+                Property=Y,
+                Factor=0,   
+                Constant=80
+                }" CornerRadius="75"
+                    BorderColor="Black"
+                    BorderWidth="2"
+                />
+    </RelativeLayout>
+
+</ContentPage>

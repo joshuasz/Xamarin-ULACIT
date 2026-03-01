@@ -1,0 +1,15 @@
+C:\Users\joshu\Xamarin apps\App.semana4\App.semana4\bin\Debug\netstandard2.0\App.semana4.deps.json
+C:\Users\joshu\Xamarin apps\App.semana4\App.semana4\bin\Debug\netstandard2.0\App.semana4.dll
+C:\Users\joshu\Xamarin apps\App.semana4\App.semana4\bin\Debug\netstandard2.0\ref\App.semana4.dll
+C:\Users\joshu\Xamarin apps\App.semana4\App.semana4\bin\Debug\netstandard2.0\App.semana4.pdb
+C:\Users\joshu\Xamarin apps\App.semana4\App.semana4\obj\Debug\netstandard2.0\App.semana4.csproj.AssemblyReference.cache
+C:\Users\joshu\Xamarin apps\App.semana4\App.semana4\obj\Debug\netstandard2.0\App.semana4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joshu\Xamarin apps\App.semana4\App.semana4\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Users\joshu\Xamarin apps\App.semana4\App.semana4\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+C:\Users\joshu\Xamarin apps\App.semana4\App.semana4\obj\Debug\netstandard2.0\App.semana4.AssemblyInfoInputs.cache
+C:\Users\joshu\Xamarin apps\App.semana4\App.semana4\obj\Debug\netstandard2.0\App.semana4.AssemblyInfo.cs
+C:\Users\joshu\Xamarin apps\App.semana4\App.semana4\obj\Debug\netstandard2.0\App.semana4.csproj.CoreCompileInputs.cache
+C:\Users\joshu\Xamarin apps\App.semana4\App.semana4\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Users\joshu\Xamarin apps\App.semana4\App.semana4\obj\Debug\netstandard2.0\App.semana4.dll
+C:\Users\joshu\Xamarin apps\App.semana4\App.semana4\obj\Debug\netstandard2.0\refint\App.semana4.dll
+C:\Users\joshu\Xamarin apps\App.semana4\App.semana4\obj\Debug\netstandard2.0\App.semana4.pdb

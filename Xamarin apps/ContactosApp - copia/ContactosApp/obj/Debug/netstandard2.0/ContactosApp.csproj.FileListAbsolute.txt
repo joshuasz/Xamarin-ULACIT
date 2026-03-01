@@ -1,0 +1,27 @@
+C:\Users\joshu\Xamarin apps\ContactosApp\ContactosApp\bin\Debug\netstandard2.0\ContactosApp.deps.json
+C:\Users\joshu\Xamarin apps\ContactosApp\ContactosApp\bin\Debug\netstandard2.0\ContactosApp.dll
+C:\Users\joshu\Xamarin apps\ContactosApp\ContactosApp\bin\Debug\netstandard2.0\ref\ContactosApp.dll
+C:\Users\joshu\Xamarin apps\ContactosApp\ContactosApp\bin\Debug\netstandard2.0\ContactosApp.pdb
+C:\Users\joshu\Xamarin apps\ContactosApp\ContactosApp\obj\Debug\netstandard2.0\ContactosApp.csproj.AssemblyReference.cache
+C:\Users\joshu\Xamarin apps\ContactosApp\ContactosApp\obj\Debug\netstandard2.0\ContactosApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joshu\Xamarin apps\ContactosApp\ContactosApp\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Users\joshu\Xamarin apps\ContactosApp\ContactosApp\obj\Debug\netstandard2.0\View\ContactoView.xaml.g.cs
+C:\Users\joshu\Xamarin apps\ContactosApp\ContactosApp\obj\Debug\netstandard2.0\View\MainPage.xaml.g.cs
+C:\Users\joshu\Xamarin apps\ContactosApp\ContactosApp\obj\Debug\netstandard2.0\ContactosApp.AssemblyInfoInputs.cache
+C:\Users\joshu\Xamarin apps\ContactosApp\ContactosApp\obj\Debug\netstandard2.0\ContactosApp.AssemblyInfo.cs
+C:\Users\joshu\Xamarin apps\ContactosApp\ContactosApp\obj\Debug\netstandard2.0\ContactosApp.csproj.CoreCompileInputs.cache
+C:\Users\joshu\Xamarin apps\ContactosApp\ContactosApp\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Users\joshu\Xamarin apps\ContactosApp\ContactosApp\obj\Debug\netstandard2.0\ContactosApp.dll
+C:\Users\joshu\Xamarin apps\ContactosApp\ContactosApp\obj\Debug\netstandard2.0\refint\ContactosApp.dll
+C:\Users\joshu\Xamarin apps\ContactosApp\ContactosApp\obj\Debug\netstandard2.0\ContactosApp.pdb
+C:\Users\joshu\Xamarin apps\ContactosApp - copia\ContactosApp\obj\Debug\netstandard2.0\ContactosApp.csproj.AssemblyReference.cache
+C:\Users\joshu\Xamarin apps\ContactosApp - copia\ContactosApp\obj\Debug\netstandard2.0\ContactosApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joshu\Xamarin apps\ContactosApp - copia\ContactosApp\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Users\joshu\Xamarin apps\ContactosApp - copia\ContactosApp\obj\Debug\netstandard2.0\View\ContactoView.xaml.g.cs
+C:\Users\joshu\Xamarin apps\ContactosApp - copia\ContactosApp\obj\Debug\netstandard2.0\View\MainPage.xaml.g.cs
+C:\Users\joshu\Xamarin apps\ContactosApp - copia\ContactosApp\obj\Debug\netstandard2.0\ContactosApp.AssemblyInfoInputs.cache
+C:\Users\joshu\Xamarin apps\ContactosApp - copia\ContactosApp\obj\Debug\netstandard2.0\ContactosApp.AssemblyInfo.cs
+C:\Users\joshu\Xamarin apps\ContactosApp - copia\ContactosApp\obj\Debug\netstandard2.0\ContactosApp.csproj.CoreCompileInputs.cache
+C:\Users\joshu\Xamarin apps\ContactosApp - copia\ContactosApp\obj\Debug\netstandard2.0\ContactosApp.dll
+C:\Users\joshu\Xamarin apps\ContactosApp - copia\ContactosApp\obj\Debug\netstandard2.0\refint\ContactosApp.dll
+C:\Users\joshu\Xamarin apps\ContactosApp - copia\ContactosApp\obj\Debug\netstandard2.0\ContactosApp.pdb

@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppViews.semana2.MainPage">
+    <ScrollView>
+        <StackLayout>
+        <Frame BackgroundColor="#2196F3" Padding="24" CornerRadius="0">
+            <Label Text="Views" HorizontalTextAlignment="Center" TextColor="White" FontSize="36"/>
+        </Frame>
+
+        <BoxView BackgroundColor="Purple"
+                 HeightRequest="20"/>
+
+        <ActivityIndicator Color="Bisque"
+                           IsRunning="True"/>
+
+        <Button Text="Click"
+                TextColor="White"
+                BackgroundColor="DarkCyan"
+                FontSize="Large"
+                BorderWidth="2"
+                BorderColor="DarkSlateBlue"
+                CornerRadius="10"
+                HorizontalOptions="Center"
+                Clicked="Button_Clicked"
+                />
+
+        <DatePicker x:Name="dtp"
+                    Format="dd/MM/yyyy"/>
+
+        <Entry VerticalOptions="Center"
+               HorizontalOptions="FillAndExpand"
+               WidthRequest="200"
+               IsPassword="False"
+               Placeholder="Nombre"
+               PlaceholderColor="Bisque"
+               Text="Texto por defecto"
+               TextColor="Black"
+               FontAttributes="Bold"/>
+
+        <Editor x:Name="editor"
+                HeightRequest="100"/>
+        <!--#region Images-->
+        <Image Source="xamarin.png"
+               HorizontalOptions="Start"
+               WidthRequest="100"
+               HeightRequest="100"/>
+
+        <!--<Image Source="xamarin.gif"
+               IsAnimationPlaying="True"
+               HorizontalOptions="Start"
+               WidthRequest="100"
+               HeightRequest="100"/>-->
+        <!--#endregion-->
+
+            <Label Text="Hola Mundo"
+       VerticalOptions="Center"
+       HorizontalOptions="Center"
+       TextColor="Coral"
+       BackgroundColor="Cornsilk"
+       FontSize="Large">
+
+                <Label.FormattedText>
+                    <FormattedString>
+                        <Span Text="Texto 1"/>
+                        <Span Text="Texto 2" FontAttributes="Bold" FontSize="Large" TextColor="Red"/>
+                        <Span Text="Texto 3"/>
+                    </FormattedString>
+                </Label.FormattedText>
+            </Label>
+
+            <Picker x:Name="picker"
+        Title="Seleccione un juego"
+        SelectedIndexChanged="picker_SelectedIndexChanged">
+                <Picker.Items>
+                    <x:String>Unity</x:String>
+                    <x:String>Valhalla</x:String>
+                    <x:String>Fifa</x:String>
+                </Picker.Items>
+            </Picker>
+
+
+        </StackLayout>
+    </ScrollView>
+
+</ContentPage>

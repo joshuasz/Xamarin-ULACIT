@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ContactosApp.View.ContactoView">
+    <NavigationPage.TitleView>
+        <StackLayout Orientation="Horizontal"
+                     VerticalOptions="Center"
+                     Spacing="10">
+            <Image Source="contacto.png" />
+            <Label Text="Nuevo Contacto..."
+                   Style="{StaticResource titulo}" />
+        </StackLayout>
+    </NavigationPage.TitleView>
+    
+    <ContentPage.Content>
+        <StackLayout Margin="15">
+            <Label Text="Nombre: " 
+                   Style="{StaticResource formLabel}" />
+            <Entry Placeholder="Nombre..."
+                   Text="{Binding nuevoContacto.Nombre}" />
+
+            <Label Text="Teléfono: " 
+                   Style="{StaticResource formLabel}" />
+            <Entry Placeholder="(506)8888-8888"
+                   Text="{Binding nuevoContacto.Telefono}" />
+
+            <Label Text="Correo: " 
+                   Style="{StaticResource formLabel}" />
+            <Entry Placeholder="test@correo.com"
+                   Text="{Binding nuevoContacto.Correo}" />
+
+            <Button Text="Guardar"
+                    Style="{StaticResource btnPrimary}"
+                    Command="{Binding salvarContactoCommand}" />
+
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>

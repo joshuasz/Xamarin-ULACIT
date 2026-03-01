@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppPropina.MainPage">
+
+    <StackLayout>
+        <Frame BackgroundColor="#2196F3" Padding="24" CornerRadius="0">
+            <Label Text="APP Propina" HorizontalTextAlignment="Center" TextColor="White" FontSize="36"/>
+        </Frame>
+        <StackLayout Padding="10, 0">
+            <TableView Intent="Form"
+                       HasUnevenRows="True">
+                
+                <TableSection Title="Gastos"
+                              TextColor="#3B5998">
+                    <EntryCell x:Name="txtTotal"
+                               Label="Total: "
+                               Placeholder="0.00" 
+                               Keyboard="Numeric"
+                               Text="{Binding Propina.Total}"/>
+                    
+                    <EntryCell x:Name="txtPropina"
+                                Label="Propina: "
+                               Keyboard="Numeric"
+                               Text="{Binding Propina.Propina}"/>
+                    
+                    <EntryCell x:Name="txtNoPersonas"
+                               Label="N° Personas: "
+                               Keyboard="Numeric"
+                               Text="{Binding Propina.NoPersonas}"/>
+                </TableSection>
+
+                <TableSection >
+                    <ViewCell>
+                        <StackLayout Padding="10">
+                            <Button x:Name="btnCalcular"
+                                    Text="Calcular"
+                                    BackgroundColor="#3B5998"
+                                    TextColor="#fff"
+                                    HorizontalOptions="Center"
+                                    WidthRequest="200"
+                                    CornerRadius="25"
+                                    BorderWidth="4"
+                                    BorderColor="LightBlue"
+                                    Command="{Binding ComandoCalcular}"
+                                    />
+                        </StackLayout>
+                    </ViewCell>
+                </TableSection>
+
+                <TableSection Title="Resultados"
+                              TextColor="#3B5998">
+                    <TextCell x:Name="lblPropina"
+                              Text="Propina: "
+                              TextColor="#3B5998" 
+                              Detail="{Binding Propina.MontoPropina}"/>
+
+                    <TextCell x:Name="lblTotal"
+                              Text="Propina: "
+                              TextColor="#3B5998" 
+                              Detail="{Binding Propina.TotalGeneral}"/>
+
+                    <TextCell x:Name="lblPropinaporPersona"
+                              Text="Propina por persona: "
+                              TextColor="#3B5998" 
+                              Detail="{Binding Propina.PropinaPorPersona}"/>
+
+                    <TextCell x:Name="lblTotalPersona"
+                              Text="Total por persona: "
+                              TextColor="#3B5998" 
+                              Detail="{Binding Propina.TotalPorPersona}"/>
+                    
+                    
+                </TableSection>
+                
+            </TableView>
+        </StackLayout>
+        
+    </StackLayout>
+
+</ContentPage>
